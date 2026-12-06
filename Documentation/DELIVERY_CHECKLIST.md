@@ -11,4 +11,5 @@
 - [x] Обе презентации проверены рендером: нет обрезки текста и выходов за пределы слайда.
 - [x] Метаданные файлов очищены: автор и последнее изменение пустые, C2PA и скрытые символы отсутствуют.
 - [x] Публичный репозиторий: https://github.com/iliasnovickov-cmd/RadiationLab-VR (ветка `master`, исходники и документация; ссылка записана в `Artifacts/GITHUB_LINK.txt`).
-- [ ] Загрузить три файла (тех. презентация, артбук, ZIP с билдом) и ссылку на репозиторий в одну папку Google Drive.
+- [x] Файлы сдачи в одной папке Google Drive (доступ по ссылке, режим «Читатель»): https://drive.google.com/drive/folders/1qZ0lzNeBjfeJ7sRyoX5MimhBrpgAwRKl
+  - `RadiationLab-Техническая-презентация.pptx`, `RadiationLab-Артбук.pptx`, `RadiationLab-Windows-x64.zip`, `GITHUB_LINK.txt`; копии на Drive побайтно совпадают с локальными.
